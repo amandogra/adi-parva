@@ -3,6 +3,10 @@ body {
   color: black;
 }
 
-.site-header, .chapter-nav {
+.chapter-nav, .skip-link, .site-footer a {
   display: none;
 }
+
+.site-header { background: none; color: black; padding: 0; }
+.container { max-width: none; margin: 1rem auto; padding: 0; }
+.site-footer { color: black; opacity: 1; padding: 0; }
